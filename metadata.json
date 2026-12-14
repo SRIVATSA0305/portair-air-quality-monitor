@@ -1,0 +1,6 @@
+{
+  "name": "PORTAIR — Portable Air Quality Monitoring",
+  "description": "IoT-based portable multi-parameter air quality monitoring and alert system for traffic, industrial, waste disposal, and campus environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
